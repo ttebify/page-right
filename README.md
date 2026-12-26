@@ -22,7 +22,15 @@ It uses the GitHub login you already have, and sends nothing to anyone but GitHu
 
 ## Install
 
-It isn't in the browser stores yet, so for now you build it yourself with [Node.js](https://nodejs.org) 24 or later.
+### Microsoft Edge
+
+<a href="https://microsoftedge.microsoft.com/addons/detail/hlkihkmhofecjmdogngnfbejjhihbkon"><img src="assets/microsoft-edge-badge.png" height="48" alt="Get it from Microsoft Edge"></a>
+
+Open the page in Microsoft Edge and click **Get**.
+
+### Chrome, Firefox and other browsers
+
+It isn't in the Chrome or Firefox stores yet, so for now you build it yourself with [Node.js](https://nodejs.org) 24 or later.
 
 ```sh
 git clone https://github.com/ttebify/page-right.git
@@ -30,10 +38,12 @@ cd page-right
 npm install
 ```
 
-- **Chrome, Edge and other Chromium browsers:** run `npm run build`. In `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose `.output/chrome-mv3`.
+- **Chrome and other Chromium browsers:** run `npm run build`. In `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose `.output/chrome-mv3`.
 - **Firefox 140 or later:** run `npm run build:firefox`. In `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on** and choose `.output/firefox-mv3/manifest.json`. Firefox removes it when you quit.
 
-Then reload any GitHub tabs that are already open.
+### After installing
+
+Reload any GitHub tabs that are already open.
 
 ## Limits
 
