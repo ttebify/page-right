@@ -22,24 +22,28 @@ It uses the GitHub login you already have, and sends nothing to anyone but GitHu
 
 ## Install
 
-### Microsoft Edge
+### Chrome, Edge, Brave and other Chromium browsers
 
-<a href="https://microsoftedge.microsoft.com/addons/detail/hlkihkmhofecjmdogngnfbejjhihbkon"><img src="assets/microsoft-edge-badge.png" height="48" alt="Get it from Microsoft Edge"></a>
+<p>
+  <a href="https://chromewebstore.google.com/detail/geapekadklffahcjheklkkmjemmcimmm"><img src="assets/chrome-web-store-badge.png" height="48" alt="Available in the Chrome Web Store"></a>
+  &nbsp;&nbsp;
+  <a href="https://microsoftedge.microsoft.com/addons/detail/hlkihkmhofecjmdogngnfbejjhihbkon"><img src="assets/microsoft-edge-badge.png" height="48" alt="Get it from Microsoft Edge"></a>
+</p>
 
-Open the page in Microsoft Edge and click **Get**.
+In Edge, use the Microsoft Edge link. In Chrome, Brave, Opera, Vivaldi and other Chromium browsers, use the Chrome Web Store.
 
-### Chrome, Firefox and other browsers
+### Firefox
 
-It isn't in the Chrome or Firefox stores yet, so for now you build it yourself with [Node.js](https://nodejs.org) 24 or later.
+It isn't in the Firefox store yet, so for now you build it yourself with [Node.js](https://nodejs.org) 24 or later. You need Firefox 140 or later.
 
 ```sh
 git clone https://github.com/ttebify/page-right.git
 cd page-right
 npm install
+npm run build:firefox
 ```
 
-- **Chrome and other Chromium browsers:** run `npm run build`. In `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose `.output/chrome-mv3`.
-- **Firefox 140 or later:** run `npm run build:firefox`. In `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on** and choose `.output/firefox-mv3/manifest.json`. Firefox removes it when you quit.
+In `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on** and choose `.output/firefox-mv3/manifest.json`. Firefox removes it when you quit.
 
 ### After installing
 
