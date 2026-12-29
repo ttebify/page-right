@@ -34,16 +34,9 @@ In Edge, use the Microsoft Edge link. In Chrome, Brave, Opera, Vivaldi and other
 
 ### Firefox
 
-It isn't in the Firefox store yet, so for now you build it yourself with [Node.js](https://nodejs.org) 24 or later. You need Firefox 140 or later.
+<a href="https://addons.mozilla.org/firefox/addon/page-right-for-github/"><img src="assets/firefox-add-ons-badge.svg" height="48" alt="Get the add-on for Firefox"></a>
 
-```sh
-git clone https://github.com/ttebify/page-right.git
-cd page-right
-npm install
-npm run build:firefox
-```
-
-In `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on** and choose `.output/firefox-mv3/manifest.json`. Firefox removes it when you quit.
+You need Firefox 140 or later.
 
 ### After installing
 
